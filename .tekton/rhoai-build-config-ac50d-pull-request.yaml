@@ -29,10 +29,27 @@ spec:
   - name: build-platforms
     value:
     - linux/x86_64
+  - name: additional-tags
+    value:
+    - 'ocp-5.0-rhoai-3.6'
   - name: dockerfile
-    value: catalog/rhoai-3.6/v5.0/Dockerfile
+    value: Dockerfile
   - name: path-context
-    value: .
+    value: catalog/rhoai-3.6/v5.0
+  - name: build-args-file
+    value: catalog/rhoai-3.6/catalog_build_args.map
+  - name: skip-checks
+    value: false
+  - name: build-source-image
+    value: true
+  - name: build-type
+    value: "stage"   # Possible values: 'nightly', 'stage', 'ci'
+  - name: rhoai-version
+    value: "3.6.0"
+  - name: ocp-version
+    value: "5.0"
+  - name: fbc-pipeline-branch
+    value: "rhoai-3.6"
   pipelineSpec:
     description: |
       This pipeline is ideal for building and verifying [file-based catalogs](https://konflux-ci.dev/docs/end-to-end/building-olm/#building-the-file-based-catalog).
@@ -430,13 +447,13 @@ spec:
       - build-image-index
       taskRef:
         params:
-        - name: name
-          value: fbc-fips-check-oci-ta
-        - name: bundle
-          value: quay.io/konflux-ci/tekton-catalog/task-fbc-fips-check-oci-ta:0.1@sha256:935adb61a5c9be0f619edc8838771ad3fe08cf17689094aeaaeac493af2a2115
-        - name: kind
-          value: task
-        resolver: bundles
+        - name: url
+          value: https://github.com/asergienk/konflux-operator-tasks.git
+        - name: revision
+          value: test_clouddst_33283
+        - name: pathInRepo
+          value: task/fbc-fips-check-oci-ta/0.1/fbc-fips-check-oci-ta.yaml
+        resolver: git
       when:
       - input: $(params.skip-checks)
         operator: in
