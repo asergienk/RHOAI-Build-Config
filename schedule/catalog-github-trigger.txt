@@ -1,1 +1,1 @@
-quay.io/rhoai/odh-operator-bundle@sha256:2c76536a77ebc535738610586a703dc15181e5e1bd0519e8fba1b2ce137ca7be
+quay.io/rhoai/odh-operator-bundle@sha256:9e5a12b965f8fb8dbdbf2a31327edd1c9d37c3ee803d4cb334f626ee0c88ff1e
