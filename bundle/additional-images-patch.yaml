@@ -62,11 +62,11 @@ additionalImages:
   - name: RELATED_IMAGE_RHAII_VLLM_ROCM_FAST_2_IMAGE
     value: "registry.redhat.io/rhaii/vllm-rocm-rhel9:3.6.2-1797453422@sha256:6436eaecfa0df946090c895f2cea3a2ff8fe282fa85b5672ac383beaa8f28213"
   - name: RELATED_IMAGE_RHAII_VLLM_SPYRE_IMAGE
-    value: "registry.redhat.io/rhaii/vllm-spyre-rhel9:3.6.0-1795459329@sha256:ac90918654a12a94cfc521532c0024804d41176f1c4a2eb1dd264a683de3adac"
+    value: "registry.redhat.io/rhaii/vllm-spyre-rhel9:3.6.2-1797449084@sha256:cdf71093e60cc2bc16e846a19afdf20fc5cb1a4d2c7e567db34e79cebb649c15"
   - name: RELATED_IMAGE_RHAII_VLLM_SPYRE_FAST_1_IMAGE
-    value: "registry.redhat.io/rhaii/vllm-spyre-rhel9:3.6.0-1795459329@sha256:ac90918654a12a94cfc521532c0024804d41176f1c4a2eb1dd264a683de3adac"
+    value: "registry.redhat.io/rhaii/vllm-spyre-rhel9:3.6.2-1797449084@sha256:cdf71093e60cc2bc16e846a19afdf20fc5cb1a4d2c7e567db34e79cebb649c15"
   - name: RELATED_IMAGE_RHAII_VLLM_SPYRE_FAST_2_IMAGE
-    value: "registry.redhat.io/rhaii/vllm-spyre-rhel9:3.6.0-1795459329@sha256:ac90918654a12a94cfc521532c0024804d41176f1c4a2eb1dd264a683de3adac"
+    value: "registry.redhat.io/rhaii/vllm-spyre-rhel9:3.6.2-1797449084@sha256:cdf71093e60cc2bc16e846a19afdf20fc5cb1a4d2c7e567db34e79cebb649c15"
   - name: RELATED_IMAGE_RHAII_VLLM_CPU_IMAGE
     value: "registry.redhat.io/rhaii/vllm-cpu-rhel9:3.6.2-1797453382@sha256:d62a96cd65ec9113679cc9e355110096fd246d387c5f32cf601077e1977a62c5"
   - name: RELATED_IMAGE_RHAII_VLLM_CPU_FAST_1_IMAGE
